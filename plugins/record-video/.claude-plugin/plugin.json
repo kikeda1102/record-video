@@ -1,0 +1,11 @@
+{
+  "name": "record-video",
+  "description": "ブラウザや Electron アプリの操作を、字幕つきの mp4 動画として録画します。VOICEVOX の読み上げと BGM も付けられます。",
+  "author": {
+    "name": "kikeda1102"
+  },
+  "homepage": "https://github.com/kikeda1102/record-video",
+  "repository": "https://github.com/kikeda1102/record-video",
+  "license": "MIT",
+  "keywords": ["video", "screen-recording", "playwright", "voicevox"]
+}

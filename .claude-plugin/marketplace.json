@@ -1,0 +1,14 @@
+{
+  "name": "record-video",
+  "description": "ブラウザ操作の解説動画を録画する Claude Code プラグイン record-video を配布します。",
+  "owner": {
+    "name": "kikeda1102"
+  },
+  "plugins": [
+    {
+      "name": "record-video",
+      "source": "./plugins/record-video",
+      "description": "ブラウザや Electron アプリの操作を、字幕つきの mp4 動画として録画します。VOICEVOX の読み上げと BGM も付けられます。"
+    }
+  ]
+}
